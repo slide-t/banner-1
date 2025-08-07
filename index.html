@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Banner with Button</title>
+  <style>
+    .banner-container {
+      position: relative;
+      display: inline-block;
+      width: 100%;
+      max-width: 768px;
+    }
+
+    .banner-container img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .banner-button {
+      position: absolute;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      padding: 12px 24px;
+      background-color: #0074D9;
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 5px;
+      transition: background-color 0.3s;
+    }
+
+    .banner-button:hover {
+      background-color: #005fa3;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="banner-container">
+    <img src="https://your-image-link.jpg" alt="Website Development for Schools" />
+    <a href="https://wa.me/234XXXXXXXXXX" class="banner-button" target="_blank">
+      Contact Us on WhatsApp
+    </a>
+  </div>
+
+</body>
+</html>
